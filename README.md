@@ -13,6 +13,7 @@
 | 그래프 실습 | DFS, BFS | [graph_search](./homework/graph_search) | [스크린샷](#그래프-탐색-실습) |
 | Homework 6 | BFS and DFS for a graph: 너비 우선 탐색 (Breadth-First Search) | [BreadthFirstSearch.pde](<./homework/숙제 (Breadth-First Search)/BreadthFirstSearch/BreadthFirstSearch.pde>) | [실행 결과](#homework-6-breadth-first-search) |
 | Homework 6 | BFS and DFS for a graph: 깊이 우선 탐색 (Depth-First Search) | [DepthFirstSearch.pde](<./homework/숙제 (Depth-First Search)/DepthFirstSearch/DepthFirstSearch.pde>) | [실행 결과](#homework-6-depth-first-search) |
+| Homework 7 | Minimum Spanning Tree: 최소 신장 트리 (크루스칼 알고리즘) | [Kruskal.pde](<./homework/숙제 (Kruskal Algorithm)/Kruskal/Kruskal.pde>) | [실행 화면](#homework-7-minimum-spanning-tree-kruskal) |
 | 숙제 (Minimum Spanning Tree) | 최소 신장 트리 (프림 알고리즘) | [MinimumSpanningTree.pde](<./homework/숙제 (Minimum Spanning Tree)/MinimumSpanningTree/MinimumSpanningTree.pde>) | [실행 화면](#숙제-minimum-spanning-tree) |
 
 ## Homework 1: Sorting
@@ -153,6 +154,18 @@
 ```
 0 1 2 3 4
 ```
+
+## Homework 7: Minimum Spanning Tree (Kruskal)
+
+참고: [최소 신장 트리(MST, Minimum Spanning Tree)란](https://gmlwjd9405.github.io/2018/08/28/algorithm-mst.html)
+
+최소 신장 트리를 크루스칼 알고리즘으로 구하고 화면에 그립니다. 참고 글의 예제 그래프(정점 a~g, 간선 a-b:29, a-f:10, b-c:16, b-g:15, c-d:12, d-e:22, d-g:18, e-f:27, e-g:25)를 씁니다. 간선을 가중치 오름차순으로 정렬한 뒤 작은 것부터 하나씩 보며, 두 정점이 이미 같은 집합이면 사이클이 생기므로 건너뛰고 아니면 MST에 넣고 두 집합을 합칩니다(union-find). 간선이 n-1개가 되면 멈춥니다. 시간 복잡도는 정렬이 좌우하는 O(E log E)입니다.
+
+화면에서 회색 선은 그래프의 전체 간선, 주황색 선은 MST에 선택된 간선입니다. 선택되는 간선은 a-f(10), c-d(12), b-g(15), b-c(16), d-e(22), e-f(27)이고, d-g(18)와 e-g(25)는 사이클이 생겨 빠집니다. 합은 102입니다.
+
+<a href="./homework/숙제%20(Kruskal%20Algorithm)/Kruskal/Kruskal.pde"><img src="./images/hw7/Kruskal.png" width="640" alt="크루스칼 알고리즘으로 구한 최소 신장 트리"></a>
+
+코드: [Kruskal.pde](<./homework/숙제 (Kruskal Algorithm)/Kruskal/Kruskal.pde>)
 
 ## 숙제 (Minimum Spanning Tree)
 
